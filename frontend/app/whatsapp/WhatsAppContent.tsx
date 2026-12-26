@@ -1,6 +1,6 @@
 "use client";
 
-const WHATSAPP_LINK = "https://chat.whatsapp.com/Jc5rfDrEBtO2uGBwWcOZzt";
+const WHATSAPP_LINK = "https://chat.whatsapp.com/K94iXX7mHez7IxXXUKFDYl";
 
 export default function WhatsAppContent() {
   const handleJoinClick = () => {
